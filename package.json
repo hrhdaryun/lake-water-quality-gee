@@ -1,0 +1,10 @@
+{
+  "name": "lake-water-quality-gee-js",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Earth Engine module for lake water-quality indices (tests run under Node.js)",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

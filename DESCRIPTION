@@ -1,0 +1,22 @@
+Package: lakewqgee
+Type: Package
+Title: Lake Water-Quality Indicators from Satellite Time Series
+Version: 0.1.0
+Authors@R: person("hamidreza", "heidari", email = "hamidrezaheidari08@gmail.com", role = c("aut", "cre"))
+Description: Tools for working with lake water-quality time series derived from
+    Sentinel-2 and Landsat imagery in Google Earth Engine. Provides spectral
+    water indices (NDWI, MNDWI, NDCI, NDTI), Carlson trophic state indices,
+    calibration of an index against in-situ measurements, outlier flagging,
+    monthly summaries and the Mann-Kendall trend test with the Theil-Sen slope.
+    An optional function extracts index time series directly from Earth Engine
+    through the 'rgee' package; results exported from the companion Earth
+    Engine module can be read with a helper that cleans the CSV.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: stats, graphics, utils
+Suggests: rgee, sf, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/hrhdaryun/lake-water-quality-gee
+BugReports: https://github.com/hrhdaryun/lake-water-quality-gee/issues
+RoxygenNote: 7.3.2
